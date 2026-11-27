@@ -1,0 +1,122 @@
+import { defineConfig } from 'vitepress'
+
+// 上线后把这里改成你的真实域名，sitemap 依赖它
+const SITE = 'https://example.com'
+
+const guide = [
+  {
+    text: '01 购买与部署 VPS',
+    collapsed: false,
+    items: [
+      { text: '模块导读', link: '/guide/01-vps/' },
+      { text: '怎么选 VPS', link: '/guide/01-vps/choose-provider' },
+      { text: '服务器初始化', link: '/guide/01-vps/initial-setup' },
+      { text: '安装管理面板', link: '/guide/01-vps/install-panel' }
+    ]
+  },
+  {
+    text: '02 域名购买与解析',
+    collapsed: true,
+    items: [
+      { text: '模块导读', link: '/guide/02-domain/' },
+      { text: '在哪买域名', link: '/guide/02-domain/buy-domain' },
+      { text: 'DNS 是怎么回事', link: '/guide/02-domain/dns-basics' },
+      { text: '接入 Cloudflare', link: '/guide/02-domain/cloudflare' }
+    ]
+  },
+  {
+    text: '03 绑定服务器与域名',
+    collapsed: true,
+    items: [
+      { text: '模块导读', link: '/guide/03-bind/' },
+      { text: '创建站点', link: '/guide/03-bind/create-site' },
+      { text: '安装 WordPress', link: '/guide/03-bind/install-wordpress' },
+      { text: '配置 SSL 证书', link: '/guide/03-bind/ssl' }
+    ]
+  },
+  {
+    text: '04 用 Gutenberg 装修站点',
+    collapsed: true,
+    items: [
+      { text: '模块导读', link: '/guide/04-gutenberg/' },
+      { text: '选一个块主题', link: '/guide/04-gutenberg/choose-theme' },
+      { text: '全局样式', link: '/guide/04-gutenberg/global-styles' },
+      { text: '搭建首页', link: '/guide/04-gutenberg/homepage' },
+      { text: '复用模板与区块', link: '/guide/04-gutenberg/patterns' }
+    ]
+  },
+  {
+    text: '05 插件安装指南',
+    collapsed: true,
+    items: [
+      { text: '模块导读', link: '/guide/05-plugins/' },
+      { text: '选插件的三条原则', link: '/guide/05-plugins/principles' },
+      { text: 'B2B 必备：表单插件', link: '/guide/05-plugins/b2b-forms' },
+      { text: 'B2C 必备：WooCommerce', link: '/guide/05-plugins/woocommerce' },
+      { text: '性能、安全与备份', link: '/guide/05-plugins/performance-security' }
+    ]
+  },
+  {
+    text: '06 SEO 与打开速度',
+    collapsed: true,
+    items: [
+      { text: '模块导读', link: '/guide/06-seo/' },
+      { text: '关键词与站点结构', link: '/guide/06-seo/keyword-structure' },
+      { text: 'Rank Math 基础设置', link: '/guide/06-seo/rank-math' },
+      { text: '图片压缩与 alt 写法', link: '/guide/06-seo/images-alt' },
+      { text: '缓存与 Core Web Vitals', link: '/guide/06-seo/cache-cwv' }
+    ]
+  },
+  {
+    text: '07 GA4 与 GTM',
+    collapsed: true,
+    items: [
+      { text: '模块导读', link: '/guide/07-analytics/' },
+      { text: 'GA4 的数据结构', link: '/guide/07-analytics/ga4-structure' },
+      { text: '用 GTM 部署追踪', link: '/guide/07-analytics/gtm-setup' },
+      { text: '事件与转化设置', link: '/guide/07-analytics/events-conversion' },
+      { text: '漏斗分析与复盘', link: '/guide/07-analytics/funnel' }
+    ]
+  },
+  {
+    text: '08 Google Ads 第一笔数据',
+    collapsed: true,
+    items: [
+      { text: '模块导读', link: '/guide/08-google-ads/' },
+      { text: '开户与转化跟踪', link: '/guide/08-google-ads/account-conversion' },
+      { text: '跑通第一个广告系列', link: '/guide/08-google-ads/first-campaign' },
+      { text: '第一笔真实数据复盘', link: '/guide/08-google-ads/first-data-review' }
+    ]
+  }
+]
+
+export default defineConfig({
+  lang: 'zh-CN',
+  title: '从 0 到 1 搭建 WordPress 独立站',
+  description:
+    '从购买 VPS、绑定域名到 Gutenberg 装修、插件、SEO、GA4 与 Google Ads，一套可复现的 WordPress 建站流程。',
+  cleanUrls: true,
+  lastUpdated: true,
+  head: [
+    ['link', { rel: 'icon', href: '/logo.svg' }],
+    ['meta', { name: 'author', content: 'Yancy' }]
+  ],
+  sitemap: { hostname: SITE },
+
+  themeConfig: {
+    nav: [
+      { text: '教程', link: '/guide/', activeMatch: '/guide/' },
+      { text: '服务', link: '/services' },
+      { text: '关于', link: '/about' }
+    ],
+    sidebar: { '/guide/': guide },
+    search: { provider: 'local' },
+    outline: { level: [2, 3], label: '本页目录' },
+    docFooter: { prev: '上一篇', next: '下一篇' },
+    lastUpdated: { text: '最后更新于' },
+    footer: {
+      message: '持续更新中，每个模块都可以独立阅读',
+      copyright: '© 2026 Yancy'
+    }
+  }
+})
