@@ -1,0 +1,16 @@
+/* 正文图片可点击放大 */
+.vp-doc img {
+  cursor: zoom-in;
+}
+
+.vp-doc img.no-zoom {
+  cursor: default;
+}
+
+.medium-zoom-overlay {
+  z-index: 60;
+}
+
+.medium-zoom-image--opened {
+  z-index: 61;
+}

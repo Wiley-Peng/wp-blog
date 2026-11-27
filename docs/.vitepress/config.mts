@@ -10,6 +10,7 @@ const guide = [
     items: [
       { text: '模块导读', link: '/guide/01-vps/' },
       { text: '怎么选 VPS', link: '/guide/01-vps/choose-provider' },
+      { text: 'IP 类型怎么选', link: '/guide/01-vps/ip-types' },
       { text: '服务器初始化', link: '/guide/01-vps/initial-setup' },
       { text: '安装管理面板', link: '/guide/01-vps/install-panel' }
     ]

@@ -17,8 +17,9 @@ description: 从选服务商到装好管理面板，把一台空服务器变成�
 ## 本模块内容
 
 1. [怎么选 VPS](/guide/01-vps/choose-provider)：机房、线路、配置、预算
-2. [服务器初始化](/guide/01-vps/initial-setup)：SSH、用户、防火墙、时区、swap
-3. [安装管理面板](/guide/01-vps/install-panel)：装完立刻能建站
+2. [IP 类型怎么选](/guide/01-vps/ip-types)：机房 IP、住宅 IP、共享代理的区别与选择
+3. [服务器初始化](/guide/01-vps/initial-setup)：SSH、防火墙、Windows 与 Mac 连服务器
+4. [安装管理面板](/guide/01-vps/install-panel)：装完立刻能建站
 
 ## 完成后你会得到
 
