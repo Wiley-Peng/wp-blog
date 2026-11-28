@@ -243,21 +243,66 @@ app/
 
 ### 临时给别人看看：Live Link
 
-站点面板上方有 **Live Link**，点 **Enable** 会生成一个临时公网地址，把链接发给别人就能打开你的站。
+站点面板中间切到 **Tools** → **Live Links**。没登录时右边是灰的，中间会提示先登录：
 
-第一次用需要登录 Local 账号，点 **Log in to use** 会跳到浏览器：
+![未登录状态下，Live Links 显示 Log in to use](/images/wp-local/wp-local-27-login.jpg)
 
-![Local 账号登录页，可以用 Google、GitHub 或邮箱链接登录](/images/wp-local/wp-local-25-login.jpg)
+点 **Log in to use**（或左上角头像 → **Log in to Local**），浏览器会打开 Local 账号登录页：
 
-登录成功后，点绿色的 **Open Local to continue**，把授权交回客户端：
+![Local 账号登录页，可以用 Google、GitHub 或邮箱登录](/images/wp-local/wp-local-25-login.jpg)
 
-![登录成功页，点 Open Local to continue 返回客户端](/images/wp-local/wp-local-26-login-success.jpg)
+可以用 Google、GitHub，也可以填邮箱密码。**没有账号就点右上角的 Create an account 现场注册**：
+
+![登录页右上角的 Create an account](/images/wp-local/wp-local-28-create-account.jpg)
+
+![注册表单：名字、邮箱、两次密码](/images/wp-local/wp-local-29-signup-form.jpg)
+
+注册或登录成功后，页面显示 Success，点绿色按钮把授权交回客户端：
+
+![登录成功，点 Open Local to continue 返回 Local](/images/wp-local/wp-local-30-login-success.jpg)
+
+回到 Local，live links显示如下表示登录成功：
+
+![Local 账号页，可以传头像、填写名字](/images/wp-local/wp-local-33-live-link-off.jpg)
+
+打开开关后，会生成一个临时网址和一组成对的账号密码：
+保存好账号/密码/Open live Link
+
+![Live Links 打开后生成 URL、用户名、密码](/images/wp-local/wp-local-32-live-link-on.jpg)
+
+把这组信息发给对方，对方输入账号密码就能看你的站。看完把开关关掉，链接立刻失效：
 
 - 适合给客户看方案、给朋友看效果
 - 关掉就失效，不适合长期挂着
 - 免费额度有限，别拿它当正式环境
 
-> Live Links 需要登录 Local 账号，国内网络经常连不上登录服务（表现是浏览器里显示登录成功，客户端还是「未登录」）。这不影响建站和练手；需要临时把站给别人看，用 cpolar、ngrok 这类隧道工具效果一样，也不用账号。
+#### 踩坑：浏览器显示登录成功，Local 里还是「未登录」
+
+**现象**：浏览器那一步明明显示 `Success! You're logged in`，点完 `Open Local to continue` 回到客户端，界面依旧是「Log in to your Local account to use Live Links」，开关还是灰的。
+
+**原因不在浏览器，也不是缓存。** Local 拿到登录令牌后，会立刻用这个令牌去拉一次账号资料（头像、名字等）。如果账号资料是空的，这一步请求会抛异常，而客户端没有对这条请求做容错，于是把刚拿到的登录状态一起丢掉——表现出来就是「登录了，但没登录上」。
+
+```text
+fetch failed
+No handler found for deep link URL plainUrl:"flywheel-local://"
+```
+
+**解法：先让账号有一份完整资料，再登录。**
+
+1. 在登录页点 **Create an account**，新建一个账号（或登录已有账号）
+2. 进入账号页，上传一张头像，填好 First Name / Last Name
+3. 回到 Local，重新点 **Log in to use**，完整走一遍授权
+   ![关掉开关后，链接失效](/images/wp-local/wp-local-31-account.jpg)
+
+资料补齐后，客户端那次资料请求能正常返回，登录状态就留住了，Live Links 也就解锁了。
+
+> 如果这时候本地 MySQL 又起不来，报 `ibdata1` 被占用之类，是上一个 `mysqld.exe` 没退干净。Windows 下执行 `taskkill /f /im mysqld.exe` 杀掉残留进程，再在 Local 里重新启动站点即可。
+
+```bash
+taskkill /f /im mysqld.exe
+```
+
+![服务器启动报错](/images/wp-local/wp-local-34-database-error.png)
 
 ## 它做不到的事
 
