@@ -12,6 +12,7 @@ description: 页面缓存、浏览器缓存、CDN，以及 LCP、CLS、INP 怎�
 - 页面缓存与浏览器缓存的区别
 - CDN 与 Cloudflare 的缓存规则
 - LCP、CLS、INP 分别是什么，怎么测
+- 常用的SEO插件：Ahrefs/SEMrush/Yoast
 - 最常拖慢速度的几类插件
 
 ## 写作提示
