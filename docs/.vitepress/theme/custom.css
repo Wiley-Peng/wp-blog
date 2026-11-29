@@ -119,3 +119,190 @@
     font-size: 26px;
   }
 }
+/* ===== 页脚联系方式 ===== */
+.site-contact {
+  margin-top: 64px;
+  border-top: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+}
+
+.site-contact__inner {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 28px 24px 40px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.site-contact__qr {
+  width: 104px;
+  height: 104px;
+  border-radius: 8px;
+  background: #fff;
+  flex-shrink: 0;
+}
+
+.site-contact__text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.site-contact__title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+}
+
+.site-contact__desc {
+  margin: 0;
+  font-size: 13px;
+  color: var(--vp-c-text-2);
+}
+
+.site-contact__xhs {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+}
+
+.site-contact__xhs:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .site-contact__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px 20px 32px;
+  }
+}
+
+/* ===== 微信号复制 ===== */
+.wx-copy {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0 4px;
+}
+
+.wx-copy__label {
+  font-size: 14px;
+  color: var(--vp-c-text-2);
+}
+
+.wx-copy__id {
+  font-family: var(--vp-font-family-mono);
+  font-size: 15px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+}
+
+.wx-copy__btn {
+  font-size: 13px;
+  padding: 4px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.wx-copy__btn:hover {
+  background: var(--vp-c-brand-1);
+  color: #fff;
+}
+
+/* ===== 微信图标复制 ===== */
+.wx-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0 4px;
+  padding: 8px 16px 8px 10px;
+  border-radius: 40px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.wx-icon-btn:hover {
+  border-color: var(--vp-c-brand-1);
+}
+
+.wx-icon-btn.is-copied {
+  border-color: var(--vp-c-brand-1);
+}
+
+.wx-icon-btn__img {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: block;
+}
+
+.wx-icon-btn__text {
+  font-size: 14px;
+  color: var(--vp-c-text-2);
+}
+
+.wx-icon-btn.is-copied .wx-icon-btn__text {
+  color: var(--vp-c-brand-1);
+}
+
+.site-contact__wx {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--vp-c-text-2);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.site-contact__wx:hover {
+  color: var(--vp-c-brand-1);
+}
+
+.site-contact__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: block;
+}
+
+.site-contact__links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-shrink: 0;
+}
+
+.site-contact__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.site-contact__link:hover {
+  opacity: 0.75;
+}
+
+.site-contact__link--btn {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}

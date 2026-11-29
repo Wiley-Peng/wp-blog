@@ -1,4 +1,6 @@
-import DefaultTheme from 'vitepress/theme'
+﻿import DefaultTheme from 'vitepress/theme'
+import Layout from './Layout.vue'
+import CopyWechat from './components/CopyWechat.vue'
 import mediumZoom from 'medium-zoom'
 import { onMounted, watch, nextTick } from 'vue'
 import { useRoute } from 'vitepress'
@@ -6,6 +8,10 @@ import './custom.css'
 
 export default {
   extends: DefaultTheme,
+  Layout,
+  enhanceApp({ app }) {
+    app.component('CopyWechat', CopyWechat)
+  },
   setup() {
     const route = useRoute()
 

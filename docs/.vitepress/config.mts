@@ -1,4 +1,4 @@
-import { defineConfig } from "vitepress";
+﻿import { defineConfig } from "vitepress";
 
 // 上线后把这里改成你的真实域名，sitemap 依赖它
 const SITE = "https://example.com";
@@ -116,14 +116,14 @@ export default defineConfig({
   lastUpdated: true,
   head: [
     ["link", { rel: "icon", href: "/logo.svg" }],
-    ["meta", { name: "author", content: "Yancy" }],
+    ["meta", { name: "author", content: "Wiley" }],
   ],
   sitemap: { hostname: SITE },
 
   themeConfig: {
     nav: [
       { text: "教程", link: "/guide/", activeMatch: "/guide/" },
-      { text: "服务", link: "/services" },
+      { text: "合作", link: "/services" },
       { text: "关于", link: "/about" },
     ],
     sidebar: { "/guide/": guide },
@@ -133,7 +133,7 @@ export default defineConfig({
     lastUpdated: { text: "最后更新于" },
     footer: {
       message: "持续更新中，每个模块都可以独立阅读",
-      copyright: "© 2026 Yancy",
+      copyright: "© 2026 Wiley",
     },
   },
 });
