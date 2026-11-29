@@ -26,8 +26,7 @@ const guide = [
     items: [
       { text: "模块导读", link: "/guide/02-domain/" },
       { text: "在哪买域名", link: "/guide/02-domain/buy-domain" },
-      { text: "DNS 是怎么回事", link: "/guide/02-domain/dns-basics" },
-      { text: "接入 Cloudflare", link: "/guide/02-domain/cloudflare" },
+      { text: "DNS 解析", link: "/guide/02-domain/dns-basics" },
     ],
   },
   {
@@ -35,8 +34,7 @@ const guide = [
     collapsed: true,
     items: [
       { text: "模块导读", link: "/guide/03-bind/" },
-      { text: "创建站点", link: "/guide/03-bind/create-site" },
-      { text: "安装 WordPress", link: "/guide/03-bind/install-wordpress" },
+      { text: "一键部署 WordPress", link: "/guide/03-bind/install-wordpress" },
       { text: "配置 SSL 证书", link: "/guide/03-bind/ssl" },
     ],
   },
@@ -74,6 +72,7 @@ const guide = [
       { text: "Rank Math 基础设置", link: "/guide/06-seo/rank-math" },
       { text: "图片压缩与 alt 写法", link: "/guide/06-seo/images-alt" },
       { text: "缓存与 Core Web Vitals", link: "/guide/06-seo/cache-cwv" },
+      { text: "接入 Cloudflare", link: "/guide/06-seo/cloudflare" },
     ],
   },
   {
