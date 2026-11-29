@@ -1,4 +1,4 @@
-/* 正文图片可点击放大 */
+﻿/* 正文图片可点击放大 */
 .vp-doc img {
   cursor: zoom-in;
 }
@@ -306,3 +306,47 @@
   font: inherit;
   cursor: pointer;
 }
+
+/* 有左侧目录的页面，页脚内容让开侧边栏宽度 */
+@media (min-width: 960px) {
+  body:has(.VPSidebar) .site-contact__inner {
+    padding-left: calc(var(--vp-sidebar-width) + 24px);
+  }
+}
+
+.site-contact__copy {
+  margin: 0 0 0 auto;
+  font-size: 12px;
+  color: var(--vp-c-text-3);
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .site-contact__copy {
+    margin: 8px 0 0;
+  }
+}
+
+/* 顶栏压住侧边栏与其遮罩，避免文字重影 */
+.VPNav,
+.VPNavBar {
+  z-index: 60 !important;
+}
+
+.VPNavBar {
+  background-color: var(--vp-c-bg) !important;
+}
+
+.VPSidebar,
+.VPSidebar .curtain {
+  z-index: 10 !important;
+}
+
+
+
+
+/* 有侧边栏时，顶栏标题区是绝对定位的窄条，给它实底色避免透出下层 */
+.VPNavBar.has-sidebar .title {
+  background-color: var(--vp-c-bg) !important;
+}
+

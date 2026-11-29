@@ -121,6 +121,7 @@ export default defineConfig({
   sitemap: { hostname: SITE },
 
   themeConfig: {
+    siteTitle: "从 0-1 搭建WordPress独立站",
     nav: [
       { text: "教程", link: "/guide/", activeMatch: "/guide/" },
       { text: "合作", link: "/services" },
@@ -131,9 +132,5 @@ export default defineConfig({
     outline: { level: [2, 3], label: "本页目录" },
     docFooter: { prev: "上一篇", next: "下一篇" },
     lastUpdated: { text: "最后更新于" },
-    footer: {
-      message: "持续更新中，每个模块都可以独立阅读",
-      copyright: "© 2026 Wiley",
-    },
   },
 });

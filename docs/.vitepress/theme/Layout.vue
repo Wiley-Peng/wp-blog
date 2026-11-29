@@ -1,18 +1,14 @@
 ﻿<script setup lang="ts">
 import DefaultTheme from "vitepress/theme";
-import { useData } from "vitepress";
-import { computed, ref } from "vue";
+import { ref } from "vue";
 
 const { Layout } = DefaultTheme;
-const { frontmatter } = useData();
 
-// 把这两个换成你自己的
 const XHS_URL =
   "https://www.xiaohongshu.com/user/profile/6023f67e000000000100085c";
 const XHS_NAME = "小红书";
 const WECHAT_ID = "Weili-Peng";
 
-const isHome = computed(() => frontmatter.value?.layout === "home");
 const copied = ref(false);
 
 async function copyWechat() {
@@ -29,7 +25,7 @@ async function copyWechat() {
 <template>
   <Layout>
     <template #layout-bottom>
-      <footer v-if="!isHome" class="site-contact">
+      <footer class="site-contact">
         <div class="site-contact__inner">
           <div class="site-contact__links">
             <button
@@ -68,6 +64,7 @@ async function copyWechat() {
               WordPress、VPS、DNS、SEO 等相关问题可以找我
             </p>
           </div>
+          <p class="site-contact__copy">© 2026 Wiley</p>
         </div>
       </footer>
     </template>
