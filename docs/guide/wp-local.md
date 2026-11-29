@@ -1,6 +1,7 @@
----
+﻿---
 title: 零成本用 WP Local 搭建并装修站点
 description: 不买服务器、不买域名，在自己电脑上装一套完整 WordPress，把后台、区块编辑器和插件先练熟。
+outline: [1, 3]
 ---
 
 # 零成本用 WP Local 搭建并装修站点

@@ -1,6 +1,7 @@
----
+﻿---
 title: 用 GTM 部署追踪
 description: 建容器、装代码、配 GA4 标签，用预览模式验证。
+outline: [1, 3]
 ---
 
 # 用 GTM 部署追踪

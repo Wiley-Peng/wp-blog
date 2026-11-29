@@ -1,6 +1,7 @@
----
+﻿---
 title: B2C 必备：WooCommerce
 description: 什么时候该用 WooCommerce，商品、支付、运费和结账怎么配。
+outline: [1, 3]
 ---
 
 # B2C 必备：WooCommerce

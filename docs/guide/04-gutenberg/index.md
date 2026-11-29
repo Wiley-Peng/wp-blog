@@ -1,6 +1,7 @@
----
+﻿---
 title: 模块 04：用 Gutenberg 装修站点
 description: 用块编辑器搭首页、统一全局样式，不写代码也能做出专业的页面。
+outline: [1, 3]
 ---
 
 # 模块 04：用 Gutenberg 装修站点

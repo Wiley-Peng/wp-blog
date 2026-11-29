@@ -4,6 +4,7 @@
 const SITE = "https://example.com";
 
 const guide = [
+  { text: "教程目录", link: "/guide/" },
   {
     text: "开始之前",
     collapsed: false,
@@ -121,6 +122,7 @@ export default defineConfig({
   sitemap: { hostname: SITE },
 
   themeConfig: {
+    outline: { level: [1, 3], label: "本页目录" },
     siteTitle: "从 0-1 搭建WordPress独立站",
     nav: [
       { text: "教程", link: "/guide/", activeMatch: "/guide/" },
@@ -129,7 +131,6 @@ export default defineConfig({
     ],
     sidebar: { "/guide/": guide },
     search: { provider: "local" },
-    outline: { level: [2, 3], label: "本页目录" },
     docFooter: { prev: "上一篇", next: "下一篇" },
     lastUpdated: { text: "最后更新于" },
   },

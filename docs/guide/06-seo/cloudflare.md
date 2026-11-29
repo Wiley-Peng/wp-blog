@@ -1,6 +1,7 @@
----
+﻿---
 title: 接入 Cloudflare
 description: 等站点真的跑起来、开始有人访问之后再做的加速步骤：把域名交给 Cloudflare，开缓存、管 DNS。
+outline: [1, 3]
 ---
 
 # 接入 Cloudflare

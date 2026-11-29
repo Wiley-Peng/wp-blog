@@ -350,3 +350,26 @@
   background-color: var(--vp-c-bg) !important;
 }
 
+
+/* 目录里的 h1 / h2 / h3 统一左对齐 */
+.VPDocAsideOutline .outline-link.nested {
+  padding-left: 0 !important;
+}
+
+/* 目录条目统一左对齐（覆盖组件样式，含 !important） */
+nav.VPDocAsideOutline .outline-link,
+nav.VPDocAsideOutline .outline-link.nested {
+  padding-left: 0 !important;
+}
+
+/* 目录的二级列表缩进归零，保证所有条目左边缘一致 */
+.VPDocAsideOutline .VPDocOutlineItem.nested,
+ul.VPDocOutlineItem.nested {
+  padding-left: 0 !important;
+}
+
+
+/* 去掉右侧目录底部的渐隐遮罩，页脚上方不再有一条压暗 */
+.aside-curtain {
+  background: none !important;
+}

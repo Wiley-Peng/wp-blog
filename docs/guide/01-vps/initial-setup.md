@@ -1,6 +1,7 @@
----
+﻿---
 title: 服务器初始化
 description: 拿到 IP 和 root 密码之后怎么连上去：Vultr 防火墙放行 22、80、443，Windows 和 Mac 打开终端与 SSH 登录的完整步骤，以及连不上时的排查顺序。
+outline: [1, 3]
 ---
 
 # 服务器初始化

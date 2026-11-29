@@ -1,6 +1,7 @@
 ﻿---
 title: 关于我
 description: 做 WordPress 独立站，也写这套从 0 到 1 的建站教程。踩过的坑都记在这里。
+outline: [1, 3]
 ---
 
 # 关于我

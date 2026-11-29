@@ -1,6 +1,7 @@
----
+﻿---
 title: 模块 05：插件安装指南
 description: B2B 表单、WooCommerce、性能与安全，只装真正需要的插件。
+outline: [1, 3]
 ---
 
 # 模块 05：插件安装指南

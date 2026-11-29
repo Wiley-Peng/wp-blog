@@ -1,6 +1,7 @@
----
+﻿---
 title: 模块 08：Google Ads 第一笔真实数据
 description: 开户、转化跟踪、第一个搜索广告系列，以及第一笔数据的复盘方法。
+outline: [1, 3]
 ---
 
 # 模块 08：Google Ads 第一笔真实数据

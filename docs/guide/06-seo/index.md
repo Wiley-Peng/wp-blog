@@ -1,6 +1,7 @@
----
+﻿---
 title: 模块 06：SEO 与打开速度
 description: 关键词、结构化数据、图片优化、缓存与 Core Web Vitals。
+outline: [1, 3]
 ---
 
 # 模块 06：SEO 与打开速度

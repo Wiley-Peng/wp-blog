@@ -1,6 +1,7 @@
----
+﻿---
 title: B2B 必备：表单插件
 description: Fluent Forms 与 WPForms 怎么选，表单该收哪些字段，怎么防垃圾。
+outline: [1, 3]
 ---
 
 # B2B 必备：表单插件

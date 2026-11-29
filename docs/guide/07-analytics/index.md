@@ -1,6 +1,7 @@
----
+﻿---
 title: 模块 07：GA4 与 GTM
 description: 从数据结构到事件埋点，让每一次点击都能被解释。
+outline: [1, 3]
 ---
 
 # 模块 07：GA4 与 GTM

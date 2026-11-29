@@ -1,6 +1,7 @@
----
+﻿---
 title: Rank Math 基础设置
 description: 标题模板、描述、schema 和 sitemap，一次配好不用再管。
+outline: [1, 3]
 ---
 
 # Rank Math 基础设置

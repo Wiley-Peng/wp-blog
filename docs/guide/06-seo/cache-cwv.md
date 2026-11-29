@@ -1,6 +1,7 @@
----
+﻿---
 title: 缓存与 Core Web Vitals
 description: 页面缓存、浏览器缓存、CDN，以及 LCP、CLS、INP 怎么达标。
+outline: [1, 3]
 ---
 
 # 缓存与 Core Web Vitals

@@ -1,6 +1,7 @@
----
+﻿---
 title: 怎么选 VPS
 description: 从机房位置、线路、配置、预算四个维度讲清怎么挑服务器，附 Vultr、DigitalOcean、搬瓦工、阿里云、腾讯云横向对比，以及 Vultr 从注册到部署的完整流程。
+outline: [1, 3]
 ---
 
 # 怎么选 VPS

@@ -1,6 +1,7 @@
----
+﻿---
 title: 复用模板与区块
 description: 把做好的结构存成 Block Pattern，用模板部件统一页头页脚。
+outline: [1, 3]
 ---
 
 # 复用模板与区块

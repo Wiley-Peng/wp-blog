@@ -1,6 +1,7 @@
----
+﻿---
 title: 模块 01：购买并部署 VPS
 description: 从选服务商到装好管理面板，把一台空服务器变成能跑 WordPress 的环境。
+outline: [1, 3]
 ---
 
 # 模块 01：购买并部署 VPS

@@ -1,6 +1,7 @@
----
+﻿---
 title: 图片压缩与 alt 写法
 description: 图片命名、WebP 转换、尺寸控制和 alt 的正确写法。
+outline: [1, 3]
 ---
 
 # 图片压缩与 alt 写法

@@ -1,6 +1,7 @@
----
+﻿---
 title: 配置 SSL 证书
 description: 用面板申请免费 Let's Encrypt 证书，打开强制 HTTPS，让地址栏出现小锁，装完这一步站点才算能给人看。
+outline: [1, 3]
 ---
 
 # 配置 SSL 证书

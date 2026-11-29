@@ -1,6 +1,7 @@
----
+﻿---
 title: 一键部署 WordPress
 description: 宝塔面板一步建站：软件商店 → 一键部署 → WordPress，站点、数据库、程序一次装好，两分钟进后台。
+outline: [1, 3]
 ---
 
 # 一键部署 WordPress
