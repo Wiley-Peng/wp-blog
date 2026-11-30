@@ -119,7 +119,11 @@ export default defineConfig({
     ["link", { rel: "icon", href: "/logo.svg" }],
     ["meta", { name: "author", content: "Wiley" }],
   ],
-  sitemap: { hostname: SITE },
+  sitemap: {
+    hostname: SITE,
+    // 404 是错误页，不参与收录；构建期 url 带 .html，所以用 includes 而不是 endsWith
+    transformItems: (items) => items.filter((item) => !item.url.includes("404")),
+  },
 
   themeConfig: {
     outline: { level: [1, 3], label: "本页目录" },
@@ -135,4 +139,9 @@ export default defineConfig({
     lastUpdated: { text: "最后更新于" },
   },
 });
+
+
+
+
+
 
