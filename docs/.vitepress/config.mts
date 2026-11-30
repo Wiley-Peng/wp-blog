@@ -130,7 +130,6 @@ export default defineConfig({
     siteTitle: "从 0-1 搭建WordPress独立站",
     nav: [
       { text: "教程", link: "/guide/", activeMatch: "/guide/" },
-      { text: "合作", link: "/services" },
       { text: "关于", link: "/about" },
     ],
     sidebar: { "/guide/": guide },
