@@ -3,6 +3,29 @@
 // 上线后把这里改成你的真实域名，sitemap 依赖它
 const SITE = "https://aizean.com";
 
+// 还没写的占位页：不进 sitemap，也不让搜索引擎收录
+const UNFINISHED = [
+  "/guide/04-gutenberg/choose-theme",
+  "/guide/04-gutenberg/global-styles",
+  "/guide/04-gutenberg/homepage",
+  "/guide/04-gutenberg/patterns",
+  "/guide/05-plugins/principles",
+  "/guide/05-plugins/b2b-forms",
+  "/guide/05-plugins/woocommerce",
+  "/guide/05-plugins/performance-security",
+  "/guide/06-seo/keyword-structure",
+  "/guide/06-seo/rank-math",
+  "/guide/06-seo/images-alt",
+  "/guide/06-seo/cache-cwv",
+  "/guide/06-seo/cloudflare",
+  "/guide/07-analytics/ga4-structure",
+  "/guide/07-analytics/gtm-setup",
+  "/guide/07-analytics/events-conversion",
+  "/guide/07-analytics/funnel",
+  "/guide/08-google-ads/account-conversion",
+  "/guide/08-google-ads/first-campaign",
+  "/guide/08-google-ads/first-data-review",
+];
 const guide = [
   { text: "教程目录", link: "/guide/" },
   {
@@ -119,12 +142,24 @@ export default defineConfig({
     ["link", { rel: "icon", href: "/logo.svg" }],
     ["meta", { name: "author", content: "Wiley" }],
   ],
+  transformHead({ pageData }) {
+    const path =
+      "/" + pageData.relativePath.replace(/index\.md$/, "").replace(/\.md$/, "");
+    if (UNFINISHED.includes(path)) {
+      return [["meta", { name: "robots", content: "noindex,follow" }]];
+    }
+    return [];
+  },
   sitemap: {
     hostname: SITE,
-    // 404 是错误页，不参与收录；构建期 url 带 .html，所以用 includes 而不是 endsWith
-    transformItems: (items) => items.filter((item) => !item.url.includes("404")),
+    // 这里拿到的 url 是相对路径（如 "404"、"about"），不是完整地址
+    transformItems: (items) =>
+      items.filter((item) => {
+        const path = "/" + item.url.replace(/^\/+/, "").replace(/\.html$/, "");
+        if (path.includes("/404")) return false;
+        return !UNFINISHED.some((u) => path === u || path === u + "/");
+      }),
   },
-
   themeConfig: {
     outline: { level: [1, 3], label: "本页目录" },
     sidebarMenuLabel: "菜单",
