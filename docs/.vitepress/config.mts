@@ -5,7 +5,6 @@ const SITE = "https://aizean.com";
 
 // 还没写的占位页：不进 sitemap，也不让搜索引擎收录
 const UNFINISHED = [
-  "/guide/04-gutenberg/choose-theme",
   "/guide/04-gutenberg/global-styles",
   "/guide/04-gutenberg/homepage",
   "/guide/04-gutenberg/patterns",
