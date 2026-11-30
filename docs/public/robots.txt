@@ -1,5 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-# 上线后把域名换成你自己的
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://aizean.com/sitemap.xml

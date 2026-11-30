@@ -1,7 +1,7 @@
 ﻿import { defineConfig } from "vitepress";
 
 // 上线后把这里改成你的真实域名，sitemap 依赖它
-const SITE = "https://example.com";
+const SITE = "https://aizean.com";
 
 const guide = [
   { text: "教程目录", link: "/guide/" },
@@ -135,3 +135,4 @@ export default defineConfig({
     lastUpdated: { text: "最后更新于" },
   },
 });
+
