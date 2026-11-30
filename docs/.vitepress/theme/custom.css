@@ -381,3 +381,10 @@ ul.VPDocOutlineItem.nested {
     z-index: 50 !important;
   }
 }
+
+/* 移动端「本页目录」下拉：左右留出 16px，和菜单项对齐 */
+@media (max-width: 959px) {
+  .VPLocalNavOutlineDropdown .items .outline {
+    padding: 8px 16px !important;
+  }
+}

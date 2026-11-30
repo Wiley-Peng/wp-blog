@@ -127,13 +127,32 @@ export default defineConfig({
 
   themeConfig: {
     outline: { level: [1, 3], label: "本页目录" },
+    sidebarMenuLabel: "菜单",
+    returnToTopLabel: "返回顶部",
+    darkModeSwitchLabel: "主题",
     siteTitle: "从 0-1 搭建WordPress独立站",
     nav: [
       { text: "教程", link: "/guide/", activeMatch: "/guide/" },
       { text: "关于", link: "/about" },
     ],
     sidebar: { "/guide/": guide },
-    search: { provider: "local" },
+    search: {
+      provider: "local",
+      options: {
+        translations: {
+          button: { buttonText: "搜索", buttonAriaLabel: "搜索" },
+          modal: {
+            noResultsText: "没有找到结果",
+            resetButtonTitle: "清空",
+            footer: {
+              selectText: "选择",
+              navigateText: "切换",
+              closeText: "关闭",
+            },
+          },
+        },
+      },
+    },
     docFooter: { prev: "上一篇", next: "下一篇" },
     lastUpdated: { text: "最后更新于" },
   },
