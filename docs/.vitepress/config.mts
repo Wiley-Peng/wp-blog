@@ -143,6 +143,8 @@ export default defineConfig({
     ["meta", { name: "author", content: "Wiley" }],
     // Bing Webmaster 验证
     ["meta", { name: "msvalidate.01", content: "AE4104F018422D1C5AA112D3753D569C" }],
+    // 百度搜索资源平台验证
+    ["meta", { name: "baidu-site-verification", content: "codeva-pFkXOAG46C" }],
   ],
   transformHead({ pageData }) {
     const path =
