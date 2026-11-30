@@ -327,27 +327,27 @@
   }
 }
 
-/* 顶栏压住侧边栏与其遮罩，避免文字重影 */
-.VPNav,
-.VPNavBar {
-  z-index: 60 !important;
-}
+/* 仅桌面端生效：顶栏压住左侧目录，避免文字重影。
+   移动端必须保留 VitePress 默认层级，否则抽屉被压在内容下面，点击无反应。 */
+@media (min-width: 960px) {
+  .VPNav,
+  .VPNavBar {
+    z-index: 60 !important;
+  }
 
-.VPNavBar {
-  background-color: var(--vp-c-bg) !important;
-}
+  .VPNavBar {
+    background-color: var(--vp-c-bg) !important;
+  }
 
-.VPSidebar,
-.VPSidebar .curtain {
-  z-index: 10 !important;
-}
+  .VPSidebar,
+  .VPSidebar .curtain {
+    z-index: 10 !important;
+  }
 
-
-
-
-/* 有侧边栏时，顶栏标题区是绝对定位的窄条，给它实底色避免透出下层 */
-.VPNavBar.has-sidebar .title {
-  background-color: var(--vp-c-bg) !important;
+  /* 有侧边栏时，顶栏标题区是绝对定位的窄条，给它实底色避免透出下层 */
+  .VPNavBar.has-sidebar .title {
+    background-color: var(--vp-c-bg) !important;
+  }
 }
 
 
@@ -372,4 +372,12 @@ ul.VPDocOutlineItem.nested {
 /* 去掉右侧目录底部的渐隐遮罩，页脚上方不再有一条压暗 */
 .aside-curtain {
   background: none !important;
+}
+/* 移动端抽屉：整屏宽、盖在内容之上，点击才能命中链接 */
+@media (max-width: 959px) {
+  .VPSidebar {
+    width: 100% !important;
+    max-width: 100% !important;
+    z-index: 50 !important;
+  }
 }
